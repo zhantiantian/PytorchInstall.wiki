@@ -1,4 +1,4 @@
-今天花了将近大半个下午的时间安装pytorch，经历各种失败，网上盛传风靡的pip3，pip方式安装都不行。。。在我的服务器上老是显示is not an acceptable platform.真是费了老夫九牛二虎之力~下面奉上热腾腾的安装攻略，在另一个csdn博客搜到滴~~~
+今天花了将近大半个下午的时间安装pytorch，经历各种失败，网上盛传风靡的pip3，pip方式安装都不行。。。在我的服务器上老是显示is not an acceptable platform.**真是费了老夫九牛二虎之力~下面奉上热腾腾的安装攻略，在另一个csdn博客搜到滴~~~**
 
 安装pytorch要安装两个模块：torch和torchvision。torch是主模块，用来搭建神经网络。torchvision是辅模块，里面有搭建好的网络可以直接用。
 1.安装pip3，ubuntu自带python3.5和2.7,所以没装python了
